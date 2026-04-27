@@ -1,0 +1,29 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Maria",
+      "age": 65,
+      "email": "maria@email.com"
+    },
+    {
+      "id": "2",
+      "name": "Pedro",
+      "age": 36,
+      "email": "pedro@email.com"
+    },
+    {
+      "id": "3",
+      "name": "Joana",
+      "age": 32,
+      "email": "joana@email.com"
+    },
+    {
+      "name": "Antonio",
+      "age": 89,
+      "email": "antonio@email.com",
+      "id": "RZcJkoI4b_s"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
